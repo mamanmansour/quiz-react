@@ -35,14 +35,14 @@ const questions = [
   },
   {
     id: 5,
-    question: "En React, qu'est-ce qui provoque un nouvel affichage du composant ?",
+    question: "Quel mécanisme ajoute une vérification supplémentaire après le mot de passe pour protéger un compte ?",
     choix: [
-      "Un console.log",
-      "La modification d'une variable locale",
-      "Un appel au setter de useState",
-      "Un commentaire dans le code",
+      "L'authentification multifacteur (MFA)",
+      "Le cache DNS",
+      "La défragmentation disque",
+      "Le protocole FTP",
     ],
-    reponse: "Un appel au setter de useState",
+    reponse: "L'authentification multifacteur (MFA)",
   },
 ];
 

@@ -1,34 +1,10 @@
 import { useState } from 'react';
 import questions from './donnees/question.js';
-
-// Composant enfant : affiche une proposition de réponse
-function BoutonChoix({ texte, selectionne, auClic }) {
-  return (
-    <button
-      type="button"
-      onClick={auClic}
-      style={{
-        display: 'block',
-        width: '100%',
-        textAlign: 'left',
-        padding: '10px 14px',
-        marginBottom: 8,
-        borderRadius: 6,
-        border: selectionne ? '2px solid #11634e' : '1px solid #666666',
-        backgroundColor: selectionne ? '#d1fae5' : '#f1f5f9',
-        color: '#111827',
-        fontWeight: selectionne ? 'bold' : 'normal',
-        cursor: 'pointer',
-      }}
-    >
-      {texte}
-    </button>
-  );
-}
+import BoutonChoix from './composants/BoutonChoix.jsx';
 
 export default function App() {
   // 1. Les mémoires (states) du quiz
-  const [indexQuestion, setIndexQuestion] = useState(0);
+  const [indexQuestion, setIndexQuestion] = useState(0);//
   const [reponses, setReponses] = useState({});
   const [quizTermine, setQuizTermine] = useState(false);
 
